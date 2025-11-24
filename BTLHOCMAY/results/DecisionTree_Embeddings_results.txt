@@ -1,0 +1,39 @@
+Thời gian huấn luyện: 184.31 giây
+Số siêu tham số: 12
+Best params: {'min_samples_split': 2, 'min_samples_leaf': 2, 'max_depth': 10, 'criterion': 'gini'}
+
+--- Đánh giá DecisionTree trên Embeddings_validation ---
+Accuracy: 0.7871
+Precision: 0.7734
+Recall: 0.7871
+F1-Score: 0.7794
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.78      0.81      0.79       705
+           1       0.19      0.10      0.13        73
+           2       0.82      0.83      0.83       805
+
+    accuracy                           0.79      1583
+   macro avg       0.60      0.58      0.58      1583
+weighted avg       0.77      0.79      0.78      1583
+
+
+--- Đánh giá DecisionTree trên Embeddings_test ---
+Accuracy: 0.7776
+Precision: 0.7595
+Recall: 0.7776
+F1-Score: 0.7672
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.77      0.82      0.79      1409
+           1       0.17      0.07      0.10       167
+           2       0.81      0.81      0.81      1590
+
+    accuracy                           0.78      3166
+   macro avg       0.58      0.57      0.57      3166
+weighted avg       0.76      0.78      0.77      3166
+

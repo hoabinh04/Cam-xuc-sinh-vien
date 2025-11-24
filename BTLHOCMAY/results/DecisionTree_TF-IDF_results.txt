@@ -1,0 +1,39 @@
+Thời gian huấn luyện: 133.78 giây
+Số siêu tham số: 12
+Best params: {'min_samples_split': 2, 'min_samples_leaf': 1, 'max_depth': None, 'criterion': 'gini'}
+
+--- Đánh giá DecisionTree trên TF-IDF_validation ---
+Accuracy: 0.8705
+Precision: 0.8665
+Recall: 0.8705
+F1-Score: 0.8683
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.89      0.88      0.88       705
+           1       0.36      0.30      0.33        73
+           2       0.89      0.92      0.90       805
+
+    accuracy                           0.87      1583
+   macro avg       0.71      0.70      0.71      1583
+weighted avg       0.87      0.87      0.87      1583
+
+
+--- Đánh giá DecisionTree trên TF-IDF_test ---
+Accuracy: 0.8418
+Precision: 0.8329
+Recall: 0.8418
+F1-Score: 0.8366
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.85      0.87      0.86      1409
+           1       0.36      0.24      0.29       167
+           2       0.86      0.88      0.87      1590
+
+    accuracy                           0.84      3166
+   macro avg       0.69      0.66      0.67      3166
+weighted avg       0.83      0.84      0.84      3166
+

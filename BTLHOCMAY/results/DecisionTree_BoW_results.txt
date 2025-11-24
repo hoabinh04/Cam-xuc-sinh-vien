@@ -1,0 +1,39 @@
+Thời gian huấn luyện: 128.95 giây
+Số siêu tham số: 12
+Best params: {'min_samples_split': 10, 'min_samples_leaf': 2, 'max_depth': None, 'criterion': 'gini'}
+
+--- Đánh giá DecisionTree trên BoW_validation ---
+Accuracy: 0.8756
+Precision: 0.8695
+Recall: 0.8756
+F1-Score: 0.8721
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.89      0.91      0.90       705
+           1       0.39      0.29      0.33        73
+           2       0.89      0.90      0.90       805
+
+    accuracy                           0.88      1583
+   macro avg       0.72      0.70      0.71      1583
+weighted avg       0.87      0.88      0.87      1583
+
+
+--- Đánh giá DecisionTree trên BoW_test ---
+Accuracy: 0.8471
+Precision: 0.8375
+Recall: 0.8471
+F1-Score: 0.8410
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.84      0.90      0.87      1409
+           1       0.34      0.21      0.26       167
+           2       0.89      0.87      0.88      1590
+
+    accuracy                           0.85      3166
+   macro avg       0.69      0.66      0.67      3166
+weighted avg       0.84      0.85      0.84      3166
+

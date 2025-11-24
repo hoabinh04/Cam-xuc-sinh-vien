@@ -1,0 +1,39 @@
+Thời gian huấn luyện: 3543.17 giây
+Số siêu tham số: 15
+Best params: {'n_estimators': 50, 'min_samples_split': 10, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': None}
+
+--- Đánh giá RandomForest trên TF-IDF_validation ---
+Accuracy: 0.8913
+Precision: 0.8851
+Recall: 0.8913
+F1-Score: 0.8773
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.88      0.93      0.91       705
+           1       0.73      0.11      0.19        73
+           2       0.90      0.93      0.91       805
+
+    accuracy                           0.89      1583
+   macro avg       0.84      0.66      0.67      1583
+weighted avg       0.89      0.89      0.88      1583
+
+
+--- Đánh giá RandomForest trên TF-IDF_test ---
+Accuracy: 0.8711
+Precision: 0.8674
+Recall: 0.8711
+F1-Score: 0.8546
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.85      0.94      0.89      1409
+           1       0.76      0.10      0.17       167
+           2       0.90      0.89      0.90      1590
+
+    accuracy                           0.87      3166
+   macro avg       0.84      0.64      0.65      3166
+weighted avg       0.87      0.87      0.85      3166
+

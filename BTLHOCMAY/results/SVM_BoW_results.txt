@@ -1,0 +1,35 @@
+--- Đánh giá SVM trên BoW_validation ---
+Accuracy: 0.8970
+Precision: 0.8890
+Recall: 0.8970
+F1-Score: 0.8922
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.91      0.91      0.91       705
+           1       0.43      0.27      0.33        73
+           2       0.91      0.94      0.93       805
+
+    accuracy                           0.90      1583
+   macro avg       0.75      0.71      0.72      1583
+weighted avg       0.89      0.90      0.89      1583
+
+
+--- Đánh giá SVM trên BoW_test ---
+Accuracy: 0.8787
+Precision: 0.8671
+Recall: 0.8787
+F1-Score: 0.8711
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.88      0.91      0.90      1409
+           1       0.42      0.22      0.29       167
+           2       0.90      0.92      0.91      1590
+
+    accuracy                           0.88      3166
+   macro avg       0.73      0.68      0.70      3166
+weighted avg       0.87      0.88      0.87      3166
+

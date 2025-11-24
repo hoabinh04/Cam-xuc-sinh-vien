@@ -1,0 +1,35 @@
+--- Đánh giá SVM trên Embeddings_validation ---
+Accuracy: 0.9160
+Precision: 0.9120
+Recall: 0.9160
+F1-Score: 0.9134
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.93      0.93      0.93       705
+           1       0.59      0.44      0.50        73
+           2       0.93      0.95      0.94       805
+
+    accuracy                           0.92      1583
+   macro avg       0.82      0.77      0.79      1583
+weighted avg       0.91      0.92      0.91      1583
+
+
+--- Đánh giá SVM trên Embeddings_test ---
+Accuracy: 0.9002
+Precision: 0.8934
+Recall: 0.9002
+F1-Score: 0.8957
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.91      0.94      0.92      1409
+           1       0.54      0.35      0.43       167
+           2       0.92      0.93      0.92      1590
+
+    accuracy                           0.90      3166
+   macro avg       0.79      0.74      0.76      3166
+weighted avg       0.89      0.90      0.90      3166
+

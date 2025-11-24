@@ -1,0 +1,39 @@
+Thời gian huấn luyện: 6143.40 giây
+Số siêu tham số: 15
+Best params: {'n_estimators': 150, 'min_samples_split': 10, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': 40}
+
+--- Đánh giá RandomForest trên Embeddings_validation ---
+Accuracy: 0.8920
+Precision: 0.8988
+Recall: 0.8920
+F1-Score: 0.8746
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.86      0.96      0.90       705
+           1       1.00      0.05      0.10        73
+           2       0.93      0.91      0.92       805
+
+    accuracy                           0.89      1583
+   macro avg       0.93      0.64      0.64      1583
+weighted avg       0.90      0.89      0.87      1583
+
+
+--- Đánh giá RandomForest trên Embeddings_test ---
+Accuracy: 0.8724
+Precision: 0.8687
+Recall: 0.8724
+F1-Score: 0.8515
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.83      0.96      0.89      1409
+           1       0.71      0.03      0.06       167
+           2       0.92      0.88      0.90      1590
+
+    accuracy                           0.87      3166
+   macro avg       0.82      0.62      0.62      3166
+weighted avg       0.87      0.87      0.85      3166
+

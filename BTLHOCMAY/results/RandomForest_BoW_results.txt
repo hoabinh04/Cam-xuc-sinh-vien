@@ -1,0 +1,39 @@
+Thời gian huấn luyện: 3284.79 giây
+Số siêu tham số: 15
+Best params: {'n_estimators': 50, 'min_samples_split': 10, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'max_depth': None}
+
+--- Đánh giá RandomForest trên BoW_validation ---
+Accuracy: 0.8951
+Precision: 0.8889
+Recall: 0.8951
+F1-Score: 0.8810
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.88      0.94      0.91       705
+           1       0.73      0.11      0.19        73
+           2       0.91      0.92      0.92       805
+
+    accuracy                           0.90      1583
+   macro avg       0.84      0.66      0.67      1583
+weighted avg       0.89      0.90      0.88      1583
+
+
+--- Đánh giá RandomForest trên BoW_test ---
+Accuracy: 0.8768
+Precision: 0.8765
+Recall: 0.8768
+F1-Score: 0.8611
+
+Báo cáo chi tiết:
+              precision    recall  f1-score   support
+
+           0       0.85      0.95      0.89      1409
+           1       0.83      0.11      0.20       167
+           2       0.91      0.89      0.90      1590
+
+    accuracy                           0.88      3166
+   macro avg       0.86      0.65      0.67      3166
+weighted avg       0.88      0.88      0.86      3166
+
